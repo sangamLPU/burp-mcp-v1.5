@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "Cite this record for the customized release and see the upstream reference for the original extension."
+title: "Burp MCP Custom"
+type: software
+authors:
+  - alias: sangamLPU
+    website: "https://github.com/sangamLPU"
+contact:
+  - alias: sangamLPU
+    website: "https://github.com/sangamLPU"
+version: "1.0.0-custom"
+date-released: "2026-12-01"
+license: GPL-3.0-only
+repository-code: "https://github.com/sangamLPU/burp-mcp-v1.5"
+url: "https://github.com/sangamLPU/burp-mcp-v1.5/releases/tag/v1.0.0-custom"
+commit: "8dbdd71bb3e4f0b2d4a21894b2f4825b7cdc1c78"
+references:
+  - type: software
+    title: "Burp Suite MCP Server Extension"
+    authors:
+      - name: PortSwigger
+    repository-code: "https://github.com/PortSwigger/mcp-server"
+    commit: "291034081160bc944b6df3eccd60c6fc99b477e1"

@@ -1,5 +1,13 @@
 # Burp Suite MCP Server Extension — 1.0.0-custom
 
+## Maintainer and official repository
+
+[sangamLPU](https://github.com/sangamLPU) maintains Burp MCP Custom.
+The official source and downloads are hosted at
+[sangamLPU/burp-mcp-v1.5](https://github.com/sangamLPU/burp-mcp-v1.5).
+See [authors and upstream credits](AUTHORS.md), [citation metadata](CITATION.cff),
+and [release provenance](docs/release-provenance.md).
+
 ## Overview
 
 This project is a customized derivative of PortSwigger's Burp Suite MCP
