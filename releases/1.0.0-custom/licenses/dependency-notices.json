@@ -1,0 +1,953 @@
+{
+  "com.typesafe:config:1.4.9": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.github.oshai:kotlin-logging-jvm:8.0.4": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE",
+      "dependencies/io.github.oshai/kotlin-logging-jvm/8.0.4/LICENSE"
+    ]
+  },
+  "io.ktor:ktor-client-cio-jvm:3.3.1": {
+    "bundled_in": [
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-client-core-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-client-core-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-events-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-events-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-http-cio-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-http-cio-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-http-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-http-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-io-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-network-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-network-tls-jvm:3.3.1": {
+    "bundled_in": [
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-serialization-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-serialization-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-serialization-kotlinx-json-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-serialization-kotlinx-json-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-serialization-kotlinx-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-serialization-kotlinx-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-content-negotiation-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-content-negotiation-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-core-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-cors-jvm:3.3.1": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-netty-jvm:3.3.1": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-sse-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-sse-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-websockets-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-server-websockets-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-sse-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-sse-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-utils-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-utils-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-websocket-serialization-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-websocket-serialization-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-websockets-jvm:3.5.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.ktor:ktor-websockets-jvm:3.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "io.modelcontextprotocol:kotlin-sdk-client-jvm:0.16.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "MIT License",
+        "url": "https://github.com/modelcontextprotocol/kotlin-sdk/blob/main/LICENSE"
+      }
+    ],
+    "notices": [
+      "Kotlin-MCP-SDK-LICENSE.txt"
+    ]
+  },
+  "io.modelcontextprotocol:kotlin-sdk-core-jvm:0.16.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "MIT License",
+        "url": "https://github.com/modelcontextprotocol/kotlin-sdk/blob/main/LICENSE"
+      }
+    ],
+    "notices": [
+      "Kotlin-MCP-SDK-LICENSE.txt"
+    ]
+  },
+  "io.modelcontextprotocol:kotlin-sdk-jvm:0.16.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "MIT License",
+        "url": "https://github.com/modelcontextprotocol/kotlin-sdk/blob/main/LICENSE"
+      }
+    ],
+    "notices": [
+      "Kotlin-MCP-SDK-LICENSE.txt"
+    ]
+  },
+  "io.modelcontextprotocol:kotlin-sdk-server-jvm:0.16.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "MIT License",
+        "url": "https://github.com/modelcontextprotocol/kotlin-sdk/blob/main/LICENSE"
+      }
+    ],
+    "notices": [
+      "Kotlin-MCP-SDK-LICENSE.txt"
+    ]
+  },
+  "io.netty:netty-buffer:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-codec-base:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-codec-compression:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-codec-http2:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-codec-http:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-common:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-handler:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-resolver:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-transport-classes-epoll:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-transport-classes-kqueue:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-transport-native-unix-common:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "io.netty:netty-transport:4.2.6.Final": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "Netty-4.2.6.Final-LICENSE.txt",
+      "Netty-4.2.6.Final-NOTICE.txt"
+    ]
+  },
+  "org.eclipse.jetty.alpn:alpn-api:1.1.3.v20160715": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache Software License - Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "name": "Eclipse Public License - Version 1.0",
+        "url": "http://www.eclipse.org/org/documents/epl-v10.php"
+      }
+    ],
+    "notices": [
+      "Eclipse-Public-License-1.0.html",
+      "bundled-proxy-LICENSE",
+      "jetty-parent-21.pom"
+    ]
+  },
+  "org.jctools:jctools-core:4.0.5": {
+    "bundled_in": [
+      "extension"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "JCTools-4.0.5-LICENSE.txt"
+    ]
+  },
+  "org.jetbrains.kotlin:kotlin-reflect:2.3.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlin:kotlin-reflect:2.3.21": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlin:kotlin-stdlib:2.4.21": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-collections-immutable-jvm:0.5.2": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-coroutines-slf4j:1.11.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm:0.9.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-io-core-jvm:0.9.1": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.11.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-serialization-json-io-jvm:1.11.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.11.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.jetbrains:annotations:23.0.0": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "notices": [
+      "bundled-proxy-LICENSE"
+    ]
+  },
+  "org.slf4j:slf4j-api:2.0.18": {
+    "bundled_in": [
+      "extension",
+      "proxy"
+    ],
+    "maven_license_declarations": [],
+    "notices": [
+      "dependencies/org.slf4j/slf4j-api/2.0.18/LICENSE.txt"
+    ]
+  }
+}
